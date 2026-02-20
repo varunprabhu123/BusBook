@@ -1,0 +1,13 @@
+{% block content %}
+<h2>Bus Ticket</h2>
+        <p><strong>Passenger:</strong> {{ user.username }}</p>
+        <p><strong>From:</strong> {{ trip.origin }}</p>
+        <p><strong>To:</strong> {{ trip.destination }}</p>
+        <p><strong>Date:</strong> {{ trip.date }}</p>
+        <p><strong>Time:</strong> {{ trip.time }}</p>
+        <p><strong>Seats Booked:</strong> {{ booking.seat_booked }}</p>
+        <p><strong>Booking Time:</strong> {{ booking.Booking_time }}</p>
+        <p><strong>Bus No:</strong> {{ trip.bus.number }}</p> 
+        <p><strong>Total Price:</strong>{{booking.total_price}}</P>
+{% endblock %}
+

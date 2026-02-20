@@ -1,0 +1,15 @@
+body{
+    background-color: red;
+}
+.header{
+    text-align: end;
+}
+a{
+    text-decoration: none;
+    color: black;
+    margin-right: 25px;
+}
+
+a:hover{
+    color: blue;
+}

@@ -1,0 +1,50 @@
+.login_page{
+    border: 1px solid black;
+    width: 340px;
+    margin-top: 150px;
+    margin-left: 34%;
+    height: 280px;
+    border-radius: 35px;
+    box-shadow: 10px 10px;
+}
+p{
+    text-align: center;
+    margin-bottom: 0px;
+    font-size: 30px;
+ }
+
+.input1{
+    margin-left: 80px;
+    margin-top: 25px;
+ }
+
+#button{
+    margin-left: 95px;
+    border-radius: 50px;
+    width: 150px;
+     
+ }
+
+#button:hover{
+    background: green;
+     color: black;
+}
+
+#error{
+    color: red;
+    margin-top: 8px;
+    font-size: 20px;
+}
+
+#Link{
+    text-decoration: none;
+    display: flex;
+    margin-left: 143px;
+    margin-top: 1px;
+    
+}
+
+#link:hover {
+    color: hsl(240, 94%, 19%);
+    text-decoration: dashed;
+}

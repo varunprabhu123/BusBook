@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="Main_page">
+<p>WELCOME TO BUS BOOKINGS SITE</P>
+    <div class="Link">
+        <a href='{% url "register" %}'>register if you new</a><br>
+        <a href='{% url "login" %}'> if you are already register please login</a><br>
+    </div> 
+{% comment %} <a href='{% url "trip" %}'>view trip</a> {% endcomment %}
+</div>
+{% endblock %}

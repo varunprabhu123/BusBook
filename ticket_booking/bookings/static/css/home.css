@@ -1,0 +1,26 @@
+.Main_page{
+    background-color: pink;
+    color: black;
+    /* width: 700px; */
+    height: 100px;
+    text-align: center;
+    /* margin-left: 400px; */
+    /* display: flex; */
+}
+a{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    font-size: large;
+}
+.Link{
+    margin-left: 400px;
+    display: flex;
+    gap: 70px;
+    /* margin-right: 300px; */
+}
+
+.Link a:hover{
+    text-decoration: dashed;
+    color: red;
+}

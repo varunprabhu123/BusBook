@@ -1,0 +1,27 @@
+{% extends 'master1.html' %} 
+{% load static %} 
+{% block head %}
+    {{ block.super }}
+   <link rel="stylesheet" href="{% static 'css/ticket.css' %}"> 
+{% endblock %}
+
+{% block content %} 
+<div class="header">
+<a href="{% url 'logout' %}">Logout</a>
+</div>
+<h2>Available Trips</h2> 
+<div class="row"> 
+{% for trip in trips %} 
+<div class="col-md-4"> 
+<div class="card mb-3"> 
+<div class="card-body"> 
+<h5>{{ trip.origin }} → {{ trip.destination }}</h5> 
+<p>{{ trip.date }} at {{ trip.time }} | Price: {{ trip.price }}</p> 
+<p>seat Available right now {{trip.bus.seat_count}}</P>
+<a href="/bookings/book/{{ trip.id }}/" class="btn btn-primary">Book</a> 
+</div> 
+</div> 
+</div> 
+{% endfor %} 
+</div> 
+{% endblock %} 

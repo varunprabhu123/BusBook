@@ -1,0 +1,33 @@
+{% extends "master.html" %} {% block content %}
+<div class="login_page">
+  <p>login page</p>
+  <form method="POST">
+    {% csrf_token %}
+    <div class="input1" style="margin-left: 75px; margin-top: 28px">
+      <input
+        type="text"
+        name="username"
+        placeholder="username"
+        style=""
+        class="form-control"
+      />
+      <input
+        type="password"
+        name="password"
+        placeholder="password"
+        style="
+          width: 215px;
+          margin-left: -17px;
+          margin-top: 31px;
+          margin-bottom: 28px;
+        "
+      />
+    </div>
+    <input type="submit" id="button" />
+  </form>
+  {% if error %}
+  <p id="error">{{error}}</p>
+  {% endif %}
+  <a href='{% url "register" %}' id="Link">register</a>
+</div>
+{% endblock %}
